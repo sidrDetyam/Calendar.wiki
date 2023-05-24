@@ -58,7 +58,8 @@ SAM (Serviceable Addressable Market) – люди, у которых есть т
 > 2. Не всегда есть на телефоне  
 
 
-Нужно:
+## Вывод
+Нужно:  
 * Периодически уведомлять о задаче по настроенному времени, а не один раз
 * Периодически скидывать список незавершенных задач
 * Узнавать у пользователя, что делать с невыполненными задачами
@@ -80,3 +81,9 @@ SAM (Serviceable Addressable Market) – люди, у которых есть т
 ![image](https://github.com/sidrDetyam/Calendar/assets/92669295/15ca1202-56d7-4c6f-936d-360c701398d6)
 
 ![изображение_2023-05-24_141648700](https://github.com/sidrDetyam/Calendar/assets/92669295/1bceceb7-fcf9-44c6-9774-2ac23d81cce8)
+
+
+***
+
+# Entity Attributes
+![image](https://github.com/sidrDetyam/Calendar/assets/92669295/d7675944-0720-4e45-a860-42f03acec6f7)
